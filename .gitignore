@@ -1,0 +1,23 @@
+# Manufacturing / Gerber outputs
+gbr/
+
+# KiCad automated backups
+*-backups/
+*.bak
+*_bak
+
+# KiCad lock files (created while files are open)
+*.lck
+~*.lck
+
+# KiCad local project state (window positions, active layers, zoom)
+*.kicad_prl
+
+# KiCad footprint & symbol caches (rebuilt automatically)
+fp-info-cache
+*-cache.lib
+*-rescue.*
+
+# Windows OS junk files
+Thumbs.db
+desktop.ini
